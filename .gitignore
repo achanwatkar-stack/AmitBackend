@@ -1,0 +1,5 @@
+node_modules/
+.idea/
+memory.json
+server_backup.js
+.env

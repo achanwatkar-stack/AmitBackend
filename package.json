@@ -1,0 +1,17 @@
+{
+  "name": "amitbackend",
+  "version": "1.0.0",
+  "description": "Amit AI secure backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1",
+    "openai": "^7.4.0"
+  }
+}
